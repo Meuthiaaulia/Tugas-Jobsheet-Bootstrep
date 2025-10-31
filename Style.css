@@ -1,0 +1,142 @@
+/* ==== STYLE AESTHETIC PASTEL (Ungu, Pink, Sky Blue) ==== */
+
+/* Reset dan font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdfdff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #b388eb, #f48fb1, #81d4fa);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: white !important;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #ffe6f0 !important;
+  transition: 0.3s;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(120deg, #ba68c8, #f48fb1, #4fc3f7);
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  border-bottom-left-radius: 80px;
+  border-bottom-right-radius: 80px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.hero .btn-primary {
+  background-color: white;
+  color: #8e24aa;
+  border: none;
+  font-weight: 600;
+}
+
+.hero .btn-primary:hover {
+  background-color: #f3e5f5;
+  color: #6a1b9a;
+}
+
+/* About Section */
+#about {
+  padding: 80px 0;
+  background-color: #fafaff;
+}
+
+#about img {
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(186, 104, 200, 0.2);
+}
+
+/* Cards / Products Section */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(130, 130, 130, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.card-title {
+  color: #7b1fa2;
+  font-weight: 600;
+}
+
+/* Contact Section */
+#contact {
+  background: linear-gradient(135deg, #ce93d8, #f8bbd0, #b3e5fc);
+  padding: 80px 0;
+  color: #4a148c;
+}
+
+form input, form textarea {
+  border-radius: 10px;
+  border: 1px solid #d1c4e9;
+}
+
+form button {
+  background-color: #8e24aa;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+form button:hover {
+  background-color: #ab47bc;
+  transition: 0.3s;
+}
+
+/* Footer */
+footer {
+  background-color: #6a1b9a;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer a {
+  color: #b3e5fc;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+footer a:hover {
+  color: #f48fb1;
+  transition: 0.3s;
+}
